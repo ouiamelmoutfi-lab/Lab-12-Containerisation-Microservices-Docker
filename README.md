@@ -25,3 +25,9 @@ docker run -d --name order-service-container --network microservices-net -p 8083
 ![Build 3 microservices](captures/01-maven-build-3-services.png)
 
 > **Remarque :** Docker Desktop n'était pas démarré sur ce poste lors de la génération. Les étapes `docker build`, `docker network create`, `docker run` et les tests `curl` inter-services nécessitent Docker Desktop actif.
+
+## Captures GitHub réelles
+
+**Page principale du dépôt GitHub.**
+
+![Dépôt GitHub](captures/02-github-repo.png)
